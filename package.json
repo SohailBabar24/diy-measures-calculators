@@ -1,0 +1,19 @@
+{
+  "name": "diy-measures-calculators",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculation library behind the DIY Measures website: formulas, unit conversion, input checks and tests.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "vitest run",
+    "check": "tsc --noEmit",
+    "example": "vite-node examples/concrete-slab.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^6.0.3",
+    "vite-node": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}
